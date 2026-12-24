@@ -1,0 +1,4 @@
+*.lua.tmp
+*.bc.tmp
+*.out.tmp
+.DS_Store
